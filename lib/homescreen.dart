@@ -6,7 +6,7 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         centerTitle: true,
-        title: Text('qrann'),
+        title: Text('qrannKream'),
         backgroundColor: Colors.grey,
       ),
     );
